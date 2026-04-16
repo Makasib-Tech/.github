@@ -62,7 +62,7 @@ Closes #<!-- issue number -->
 
 ## ✅ Checklist Before Merge
 
-- [ ] My code follows the [org coding standards](../copilot-instructions.md)
+- [ ] My code follows the [org coding standards](./copilot-instructions.md)
 - [ ] I have performed a self-review of my code
 - [ ] I have added JSDoc comments to all exported functions
 - [ ] I have added/updated tests that prove my fix or feature works
