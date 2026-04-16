@@ -184,7 +184,7 @@ npx jest src/services/user-service.test.ts
 
 ## Code Style
 
-- Follow the standards defined in our [Copilot Instructions](copilot-instructions.md)
+- Follow the project's coding standards and style guide
 - Run `npm run lint` before committing
 - Use `async/await` — never callbacks
 - Validate all user inputs
