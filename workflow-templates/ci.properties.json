@@ -1,0 +1,8 @@
+{
+  "name": "Makasib-Tech CI",
+  "description": "Standard CI pipeline: lint, build, test, and security audit.",
+  "iconName": "octicon workflow",
+  "categories": [
+    "Continuous integration"
+  ]
+}
