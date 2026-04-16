@@ -1,6 +1,6 @@
 {
   "name": "Makasib-Tech CI",
-  "description": "Standard CI pipeline: lint, build, test, and security audit.",
+  "description": "Standard CI pipeline for pull requests: lint, test, and npm audit on Node.js 20.",
   "iconName": "octicon workflow",
   "categories": [
     "Continuous integration"
