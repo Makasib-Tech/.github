@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Discussions
+    url: https://github.com/orgs/Makasib-Tech/discussions
+    about: Ask questions and share ideas with the community
+  - name: 📖 Documentation
+    url: https://github.com/Makasib-Tech/.github#readme
+    about: Read the project documentation before opening an issue
