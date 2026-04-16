@@ -103,4 +103,15 @@ We will not take legal action against researchers who:
 - Report vulnerabilities promptly and do not disclose them publicly before a fix
   is available.
 
-Thank you for helping keep Makasib-Tech and our users safe.
+## Our Security Practices
+
+- All dependencies are audited on every CI run (`npm audit`)
+- CodeQL static analysis runs on every push to `main`
+- Secrets are never hardcoded — managed through environment variables
+- All API inputs are validated and sanitized
+- Regular dependency updates via automated tools
+- Branch protection rules enforce code review before merge
+
+---
+
+Thank you for helping keep Makasib-Tech and our users safe. 🙏

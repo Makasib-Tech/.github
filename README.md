@@ -64,18 +64,19 @@ We believe in:
 This repo follows the [GitHub community health file](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions) standard:
 
 ```
+CONTRIBUTING.md                          # 🤝 How to contribute (org-wide default)
+SECURITY.md                              # 🔒 Vulnerability reporting policy (org-wide default)
+README.md                                # 📖 This file — repo overview
+
 .github/
-├── PULL_REQUEST_TEMPLATE.md         # 📋 Standardized PR template for every repo
-├── CONTRIBUTING.md                  # 🤝 How to contribute (branches, commits, PRs)
-├── SECURITY.md                      # 🔒 Vulnerability reporting policy
-│
+├── PULL_REQUEST_TEMPLATE.md             # 📋 Standardized PR template (org-wide default)
 └── ISSUE_TEMPLATE/
-    ├── bug_report.yml               # 🐛 Structured bug report form
-    ├── feature_request.yml          # ✨ Structured feature request form
-    └── config.yml                   # ⚙️ Issue template settings & contact links
+    ├── bug_report.yml                   # 🐛 Structured bug report form
+    ├── feature_request.yml              # ✨ Structured feature request form
+    └── config.yml                       # ⚙️ Issue template settings & contact links
 
 profile/
-└── README.md                        # 🏠 Public organization profile displayed on the org page
+└── README.md                            # 🏠 Public organization profile displayed on the org page
 ```
 
 ---
@@ -84,9 +85,9 @@ profile/
 
 | File | Purpose |
 |------|---------|
+| [`CONTRIBUTING.md`](./CONTRIBUTING.md) | Vib coders know the rules before they push — branches, commits, PR flow |
+| [`SECURITY.md`](./SECURITY.md) | How to report vulnerabilities privately with response time guarantees |
 | [`PULL_REQUEST_TEMPLATE.md`](./.github/PULL_REQUEST_TEMPLATE.md) | Every PR across the org follows the same structured format |
-| [`CONTRIBUTING.md`](./.github/CONTRIBUTING.md) | Vib coders know the rules before they push — branches, commits, PR flow |
-| [`SECURITY.md`](./.github/SECURITY.md) | How to report vulnerabilities privately with response time guarantees |
 | [`ISSUE_TEMPLATE/`](./.github/ISSUE_TEMPLATE/) | Structured bug reports & feature requests — no random issues |
 | [`profile/README.md`](./profile/README.md) | Public organization profile displayed on the GitHub org page |
 
@@ -102,7 +103,7 @@ We ❤️ contributions from the Libyan dev community and beyond! Whether you're
 4. 📤 **Push** and open a Pull Request
 5. ✅ **Pass CI** and get **1 approval** — then merge!
 
-👉 Read the full guide: [`CONTRIBUTING.md`](./.github/CONTRIBUTING.md)
+👉 Read the full guide: [`CONTRIBUTING.md`](./CONTRIBUTING.md)
 
 ---
 
@@ -116,7 +117,7 @@ Report it privately via:
 
 We acknowledge reports within **24 hours**, provide an initial assessment within **72 hours**, and aim to fix confirmed critical issues within **7 days**.
 
-👉 Full details: [`SECURITY.md`](./.github/SECURITY.md)
+👉 Full details: [`SECURITY.md`](./SECURITY.md)
 
 ---
 
