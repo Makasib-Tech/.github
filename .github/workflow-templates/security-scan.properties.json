@@ -1,0 +1,6 @@
+{
+  "name": "Makasib-Tech Security Scan",
+  "description": "Runs CodeQL static analysis on push to main and on a weekly schedule.",
+  "iconName": "shield-check",
+  "categories": ["Security", "CodeQL", "JavaScript", "TypeScript"]
+}
