@@ -72,6 +72,9 @@ This repo follows the [GitHub community health file](https://docs.github.com/en/
     ├── ci.properties.json           # 📄 CI template metadata
     ├── security-scan.yml            # 🛡️ CodeQL security analysis workflow
     └── security-scan.properties.json # 📄 Security scan template metadata
+
+profile/
+└── README.md                        # 🏠 Public organization profile displayed on the org page
 ```
 
 ---
@@ -86,6 +89,7 @@ This repo follows the [GitHub community health file](https://docs.github.com/en/
 | [`SECURITY.md`](./.github/SECURITY.md) | How to report vulnerabilities privately with response time guarantees |
 | [`ISSUE_TEMPLATE/`](./.github/ISSUE_TEMPLATE/) | Structured bug reports & feature requests — no random issues |
 | [`workflow-templates/`](./.github/workflow-templates/) | Reusable CI/CD and security pipelines available to all org repos |
+| [`profile/README.md`](./profile/README.md) | Public organization profile displayed on the GitHub org page |
 
 ---
 
