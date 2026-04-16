@@ -92,7 +92,7 @@ Report it privately via:
 - 🔐 [GitHub Private Vulnerability Reporting](https://github.com/Makasib-Tech/.github/security/advisories/new)
 - 📧 **security@makasib.tech**
 
-We acknowledge reports within **24 hours** and aim to fix critical issues within **7 days**.
+We acknowledge reports within **24 hours**, provide an initial assessment within **72 hours**, and aim to fix critical issues within **7 days**.
 
 👉 Full details: [`SECURITY.md`](https://github.com/Makasib-Tech/.github/blob/main/SECURITY.md)
 
