@@ -196,8 +196,7 @@ npm audit
 - **Functions:** ≤ 30 lines, with JSDoc comments on every export.
 - **Tests:** Co-located (`*.test.ts` next to the source file).
 
-See [`copilot-instructions.md`](./copilot-instructions.md) for the full list of
-coding conventions.
+See our [CONTRIBUTING.md](https://github.com/Makasib-Tech/.github/blob/main/CONTRIBUTING.md) for the full contribution guidelines.
 
 ---
 

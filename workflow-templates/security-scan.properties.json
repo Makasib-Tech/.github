@@ -1,8 +1,0 @@
-{
-  "name": "Makasib-Tech Security Scan",
-  "description": "CodeQL static analysis for JavaScript and TypeScript. Runs on push to main and weekly on schedule.",
-  "iconName": "octicon shield-check",
-  "categories": [
-    "Security"
-  ]
-}
