@@ -1,6 +1,6 @@
 {
   "name": "Makasib-Tech CI Pipeline",
   "description": "Runs lint, tests, and npm audit on pull requests targeting main or staging.",
-  "iconName": "rocket",
+  "iconName": "octicon rocket",
   "categories": ["Node.js", "CI", "TypeScript"]
 }

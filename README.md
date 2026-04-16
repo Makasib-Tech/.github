@@ -80,18 +80,18 @@ This repo follows the [GitHub community health file](https://docs.github.com/en/
 
 | File | Purpose |
 |------|---------|
-| [`copilot-instructions.md`](.github/copilot-instructions.md) | Enforces coding standards on every Copilot AI suggestion org-wide |
-| [`PULL_REQUEST_TEMPLATE.md`](.github/PULL_REQUEST_TEMPLATE.md) | Every PR across the org follows the same structured format |
-| [`CONTRIBUTING.md`](.github/CONTRIBUTING.md) | Vib coders know the rules before they push — branches, commits, PR flow |
-| [`SECURITY.md`](.github/SECURITY.md) | How to report vulnerabilities privately with response time guarantees |
-| [`ISSUE_TEMPLATE/`](.github/ISSUE_TEMPLATE/) | Structured bug reports & feature requests — no random issues |
-| [`workflow-templates/`](.github/workflow-templates/) | Reusable CI/CD and security pipelines available to all org repos |
+| [`copilot-instructions.md`](./.github/copilot-instructions.md) | Enforces coding standards on every Copilot AI suggestion org-wide |
+| [`PULL_REQUEST_TEMPLATE.md`](./.github/PULL_REQUEST_TEMPLATE.md) | Every PR across the org follows the same structured format |
+| [`CONTRIBUTING.md`](./.github/CONTRIBUTING.md) | Vib coders know the rules before they push — branches, commits, PR flow |
+| [`SECURITY.md`](./.github/SECURITY.md) | How to report vulnerabilities privately with response time guarantees |
+| [`ISSUE_TEMPLATE/`](./.github/ISSUE_TEMPLATE/) | Structured bug reports & feature requests — no random issues |
+| [`workflow-templates/`](./.github/workflow-templates/) | Reusable CI/CD and security pipelines available to all org repos |
 
 ---
 
 ## 🤖 Copilot Coding Standards
 
-Our [`copilot-instructions.md`](.github/copilot-instructions.md) enforces these rules on every AI suggestion:
+Our [`copilot-instructions.md`](./.github/copilot-instructions.md) enforces these rules on every AI suggestion:
 
 - ✅ Always `async/await` — never callbacks or `.then()` chains
 - ✅ Validate all inputs — never trust user data
@@ -134,7 +134,7 @@ We ❤️ contributions! Whether you're fixing a typo or building a feature, eve
 4. 📤 **Push** and open a Pull Request
 5. ✅ **Pass CI** and get **1 approval** — then merge!
 
-👉 Read the full guide: [`CONTRIBUTING.md`](.github/CONTRIBUTING.md)
+👉 Read the full guide: [`CONTRIBUTING.md`](./.github/CONTRIBUTING.md)
 
 ---
 
@@ -146,9 +146,9 @@ Report it privately via:
 - 🔐 [GitHub Private Vulnerability Reporting](https://github.com/Makasib-Tech/.github/security/advisories/new)
 - 📧 **security@makasib.tech**
 
-We respond within **48 hours** and aim to fix critical issues within **72 hours**.
+We acknowledge reports within **48 hours**, assess severity within **5 business days**, and aim to fix confirmed critical issues within **72 hours**.
 
-👉 Full details: [`SECURITY.md`](.github/SECURITY.md)
+👉 Full details: [`SECURITY.md`](./.github/SECURITY.md)
 
 ---
 
