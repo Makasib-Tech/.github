@@ -56,7 +56,7 @@ All branches must follow this naming convention:
 | `docs/` | Documentation only | `docs/update-api-readme` |
 | `refactor/` | Code improvement, no behavior change | `refactor/simplify-auth-middleware` |
 | `test/` | Adding or updating tests | `test/add-user-service-tests` |
-| `hotfix/` | Urgent production fixes | `hotfix/patch-auth-bypass` |
+| `hotfix/` | Urgent production fixes | `hotfix/fix-payment-timeout` |
 
 **Rules:**
 - Use lowercase and hyphens (no spaces or underscores)
