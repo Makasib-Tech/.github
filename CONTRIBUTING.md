@@ -21,8 +21,9 @@ need to get started.
 ## Code of Conduct
 
 All contributors must be respectful and professional. Harassment or
-discrimination of any kind is not tolerated. Report unacceptable behaviour to
-**security@makasib.tech**.
+discrimination of any kind is not tolerated. Report unacceptable behaviour
+privately to the organization owners through
+<https://github.com/Makasib-Tech/.github/security/advisories/new>.
 
 ---
 

@@ -43,7 +43,6 @@ We believe in:
 ![REST APIs](https://img.shields.io/badge/REST_APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![CodeQL](https://img.shields.io/badge/CodeQL-1F2328?style=for-the-badge&logo=github&logoColor=white)
 
 </div>
 
@@ -90,7 +89,6 @@ Found a vulnerability? **Do not open a public issue.**
 
 Report it privately via:
 - 🔐 [GitHub Private Vulnerability Reporting](https://github.com/Makasib-Tech/.github/security/advisories/new)
-- 📧 **security@makasib.tech**
 
 We acknowledge reports within **24 hours**, provide an initial assessment within **72 hours**, and aim to fix critical issues within **7 days**.
 
@@ -103,7 +101,6 @@ We acknowledge reports within **24 hours**, provide an initial assessment within
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-Makasib--Tech-181717?style=for-the-badge&logo=github)](https://github.com/Makasib-Tech)
-[![Email](https://img.shields.io/badge/Email-Contact%20Us-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@makasib.tech)
 [![Security](https://img.shields.io/badge/Security-Report-00C853?style=for-the-badge&logo=shieldsdotio&logoColor=white)](https://github.com/Makasib-Tech/.github/security/advisories/new)
 
 </div>

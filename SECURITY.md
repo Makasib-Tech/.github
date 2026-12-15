@@ -10,23 +10,17 @@ responsibly as described below.
 
 **Do NOT open a public GitHub issue for security vulnerabilities.**
 
-Instead, please report them privately using one of the following methods:
+Instead, report it privately through **GitHub Private Vulnerability Reporting**:
+<https://github.com/Makasib-Tech/.github/security/advisories/new>
 
-1. **GitHub Private Vulnerability Reporting**
-   Navigate to the affected repository → **Security** tab → **Report a
-   vulnerability** and fill in the form. This keeps the report confidential
-   between you and the maintainers.
+This works for every Makasib-Tech repository, including private ones you cannot
+see, and keeps the report confidential between you and the maintainers. Include:
 
-2. **Email**
-   Send an email to **security@makasib.tech** with:
-   - A description of the vulnerability.
-   - Steps to reproduce (proof of concept if possible).
-   - The affected repository and version/branch.
-   - Your assessment of the severity (Critical / High / Medium / Low).
-   - Your contact information so we can follow up.
-
-Encrypt sensitive emails using our PGP key if available (published on our
-website).
+- A description of the vulnerability.
+- Steps to reproduce (proof of concept if possible).
+- The affected repository, product or URL, and version/branch.
+- Your assessment of the severity (Critical / High / Medium / Low).
+- How we can reach you to follow up.
 
 ---
 
